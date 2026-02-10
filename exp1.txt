@@ -1,0 +1,9 @@
+# FORMAT: Timestamp, Server, User, ResponseTime_ms, Status
+10:00:01, web-01,  alice , 120, 200
+10:00:02, db-01,   bob,    45,  200
+# Network blip detected
+10:00:03, web-01,  alice,  900, 500
+10:00:04, app-01,  charlie, 200, 200
+10:00:05, web-02,  BOB,    150, 200
+10:00:06, db-02,   ALICE,  100, 200
+10:00:07, app-01,  dave,   500, 503

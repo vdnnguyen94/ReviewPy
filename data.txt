@@ -1,0 +1,7 @@
+# Server Log Start
+10:00:01 | SUCCESS | admin  | 2.5 GB
+10:00:02 | FAIL    | guest  | 0 KB
+10:00:03 | SUCCESS | dev    | 500 MB
+10:00:04 | SUCCESS | admin  | 100 MB
+10:00:05 | SUCCESS | dev    | 2048 KB
+10:00:06 | SUCCESS | guest  | 10 MB
